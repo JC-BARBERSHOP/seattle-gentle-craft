@@ -11,6 +11,7 @@ import FadeHaircutSeattle from "./pages/FadeHaircutSeattle";
 import BeardTrimSeattle from "./pages/BeardTrimSeattle";
 import SeattleBarbershopNearMe from "./pages/SeattleBarbershopNearMe";
 import Book from "./pages/Book";
+import Pricing2027 from "./pages/Pricing2027";
 
 const queryClient = new QueryClient();
 
@@ -28,6 +29,7 @@ const App = () => (
           <Route path="/beard-trim-seattle" element={<BeardTrimSeattle />} />
           <Route path="/seattle-barbershop-near-me" element={<SeattleBarbershopNearMe />} />
           <Route path="/book" element={<Book />} />
+          <Route path="/2027-pricing" element={<Pricing2027 />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

@@ -1,0 +1,79 @@
+import { useEffect } from "react";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import WhatsIncludedBox from "@/components/WhatsIncludedBox";
+import { SERVICES_2027 } from "@/data/pricing2027";
+import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
+
+const Pricing2027 = () => {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
+  return (
+    <>
+      <Header />
+      <main className="bg-background">
+        <section className="pt-36 md:pt-40 pb-14 md:pb-16 px-6 md:px-12 bg-secondary border-b border-border">
+          <div className="max-w-3xl mx-auto text-center">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7 }}
+            >
+              <p className="font-sans text-xs tracking-[0.4em] uppercase text-primary mb-4">
+                Joan Cruz Barbershop
+              </p>
+              <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground mb-4 leading-tight">
+                2027 Service Pricing
+              </h1>
+              <p className="font-sans text-base md:text-lg text-muted-foreground">
+                Effective January 1, 2027.
+              </p>
+            </motion.div>
+          </div>
+        </section>
+
+        <section className="py-16 md:py-24 px-6 md:px-12 bg-background">
+          <div className="max-w-3xl mx-auto">
+            <div className="divide-y divide-border border-t border-b border-border">
+              {SERVICES_2027.map((service) => (
+                <div
+                  key={service.title}
+                  className="py-5 md:py-6 flex items-baseline justify-between gap-4"
+                >
+                  <div className="min-w-0">
+                    <h2 className="font-serif text-xl md:text-2xl font-semibold text-foreground leading-snug">
+                      {service.title}
+                    </h2>
+                    <p className="font-sans text-xs tracking-[0.2em] uppercase text-muted-foreground mt-1">
+                      {service.duration}
+                    </p>
+                  </div>
+                  <span className="font-serif text-2xl md:text-3xl font-semibold text-primary shrink-0">
+                    {service.price}
+                  </span>
+                </div>
+              ))}
+            </div>
+
+            <WhatsIncludedBox />
+
+            <div className="mt-12 text-center">
+              <Link
+                to="/book"
+                className="inline-block font-sans text-xs tracking-[0.2em] uppercase px-10 py-4 bg-primary text-primary-foreground hover:bg-gold-light transition-colors duration-300"
+              >
+                Book an Appointment
+              </Link>
+            </div>
+          </div>
+        </section>
+      </main>
+      <Footer />
+    </>
+  );
+};
+
+export default Pricing2027;
