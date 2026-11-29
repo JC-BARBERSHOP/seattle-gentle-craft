@@ -5,5 +5,11 @@
       "destination": "https://jc-barbershop-107540.square.site",
       "permanent": true
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ]
 }
