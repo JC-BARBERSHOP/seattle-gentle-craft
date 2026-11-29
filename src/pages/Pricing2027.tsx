@@ -41,6 +41,28 @@ const Pricing2027 = () => {
 
         <section className="py-16 md:py-24 px-6 md:px-12 bg-background">
           <div className="max-w-3xl mx-auto">
+            <article
+              aria-labelledby="note-from-joan"
+              className="mb-12 md:mb-16 text-left border-l border-primary/40 pl-5 md:pl-8"
+            >
+              <h2
+                id="note-from-joan"
+                className="font-serif text-2xl md:text-3xl font-semibold text-foreground mb-5"
+              >
+                A note from Joan
+              </h2>
+              <div className="space-y-4 font-sans text-sm md:text-base text-muted-foreground leading-relaxed">
+                <p>
+                  When I opened in Pioneer Square, I set my opening prices to give people in Seattle a chance to get to know me and my work. So many of you came back, sent a friend, or turned a first haircut into a regular visit. Some of you have become friends along the way. Thank you for making me feel at home here.
+                </p>
+                <p>
+                  The new menu reflects the time and care I put into each private, one-to-one appointment. After 18 years behind the chair, I still enjoy talking through what you want, finding what works for your hair, and taking the time to get the details right.
+                </p>
+                <p>Thanks for being part of my shop. I’ll see you in the chair.</p>
+                <p className="font-serif text-lg md:text-xl italic text-primary pt-1">— Joan</p>
+              </div>
+            </article>
+
             <div className="divide-y divide-border border-t border-b border-border">
               {SERVICES_2027.map((service) => (
                 <div
