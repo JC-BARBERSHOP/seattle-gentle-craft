@@ -22,17 +22,15 @@ export const PRICING_2027_INCLUSIONS = [
   "Eyebrow trimming is included upon request with the Men’s Haircut and Classic Scissor Haircut.",
 ] as const;
 
-// America/Los_Angeles is PST (UTC-8) on both Dec 1, 2026 and Jan 1, 2027.
-export const ANNOUNCEMENT_START_UTC = Date.UTC(2026, 11, 1, 8, 0, 0);
+// January 1 midnight in America/Los_Angeles is PST (UTC-8).
 export const PRICING_2027_START_UTC = Date.UTC(2027, 0, 1, 8, 0, 0);
 
-export type PricingPhase = "pre-announcement" | "announcement" | "active-2027";
+export type PricingPhase = "announcement" | "active-2027";
 
 export function getPricingPhase(now: Date = new Date()): PricingPhase {
   const ts = now.getTime();
   if (ts >= PRICING_2027_START_UTC) return "active-2027";
-  if (ts >= ANNOUNCEMENT_START_UTC) return "announcement";
-  return "pre-announcement";
+  return "announcement";
 }
 
 export function shouldShowPricingAnnouncement(now: Date = new Date()): boolean {

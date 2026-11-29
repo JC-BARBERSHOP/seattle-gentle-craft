@@ -1,14 +1,12 @@
 import { motion } from "framer-motion";
 import { Phone, Instagram } from "lucide-react";
-import { Link, useLocation, useNavigate } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { useEffect, useState } from "react";
 import logoWhite from "@/assets/logo-joan-cruz.png";
-import { shouldShowPricingAnnouncement } from "@/data/pricing2027";
 
 const Header = () => {
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
-  const showAnnouncement = shouldShowPricingAnnouncement();
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 50);
@@ -34,19 +32,6 @@ const Header = () => {
       "bg-background/95 backdrop-blur-md border-b border-border" :
       "bg-transparent"}`
       }>
-      {showAnnouncement && (
-        <div className="bg-charcoal-dark/95 border-b border-primary/25 px-4 py-2 text-center">
-          <p className="font-sans text-xs md:text-[13px] text-foreground/90 leading-snug flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
-            <span>New service pricing starts January 1, 2027</span>
-            <Link
-              to="/2027-pricing"
-              className="text-primary underline underline-offset-4 hover:text-gold-light transition-colors py-0.5 font-medium"
-            >
-              View 2027 pricing
-            </Link>
-          </p>
-        </div>
-      )}
       <div className="max-w-7xl mx-auto px-4 md:px-12 flex items-center justify-between h-16 md:h-20">
         <Link to="/" className="flex items-center">
           <motion.img

@@ -4,12 +4,16 @@ import Footer from "@/components/Footer";
 import WhatsIncludedBox from "@/components/WhatsIncludedBox";
 import { SERVICES_2027 } from "@/data/pricing2027";
 import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
+import { Link, Navigate } from "react-router-dom";
+import { use2027PricingActive } from "@/hooks/use-pricing2027";
 
 const Pricing2027 = () => {
+  const active = use2027PricingActive();
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
+
+  if (active) return <Navigate to="/#services" replace />;
 
   return (
     <>

@@ -2,7 +2,8 @@ import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Link } from "react-router-dom";
 import WhatsIncludedBox from "@/components/WhatsIncludedBox";
-import { is2027PricingActive, SERVICES_2027 } from "@/data/pricing2027";
+import { SERVICES_2027 } from "@/data/pricing2027";
+import { use2027PricingActive } from "@/hooks/use-pricing2027";
 
 const services = [
 {
@@ -52,7 +53,7 @@ const services = [
 const ServicesSection = () => {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-100px" });
-  const use2027Menu = is2027PricingActive();
+  const use2027Menu = use2027PricingActive();
 
   return (
     <section id="services" className="section-padding bg-secondary" ref={ref}>
@@ -69,6 +70,17 @@ const ServicesSection = () => {
           <h2 className="font-serif md:text-5xl lg:text-6xl font-semibold text-foreground text-4xl">
             Services
           </h2>
+          {!use2027Menu && (
+            <p className="mt-6 font-sans text-sm text-muted-foreground leading-relaxed">
+              <span className="block">New service pricing takes effect January 1, 2027.</span>
+              <Link
+                to="/2027-pricing"
+                className="inline-block mt-2 text-primary underline underline-offset-4 hover:text-gold-light transition-colors"
+              >
+                View 2027 Pricing →
+              </Link>
+            </p>
+          )}
         </motion.div>
 
         {use2027Menu ? (
