@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 
-const SQUARE_URL = "https://jc-barbershop-107540.square.site";
+const SQUARE_URL = "https://joancruzbarbershop.square.site";
 
 const Book = () => {
   useEffect(() => {

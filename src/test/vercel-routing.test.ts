@@ -12,7 +12,7 @@ describe("Vercel production routing", () => {
   it("preserves the permanent Square booking redirect", () => {
     expect(config.redirects.find(({ source }) => source === "/book")).toEqual({
       source: "/book",
-      destination: "https://jc-barbershop-107540.square.site",
+      destination: "https://joancruzbarbershop.square.site",
       permanent: true,
     });
   });
