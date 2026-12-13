@@ -3,10 +3,13 @@ import { Phone, Instagram } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { useEffect, useState } from "react";
 import officialLogo from "@/assets/joan-cruz-official-logo.webp";
+import LanguageToggle from "@/components/LanguageToggle";
+import { useLanguage } from "@/i18n/language";
 
 const Header = () => {
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
+  const { copy } = useLanguage();
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 50);
@@ -46,13 +49,13 @@ const Header = () => {
         <nav className="hidden md:flex items-center gap-8">
           {isHome ?
           <>
-              {["About", "Services", "Gallery", "Location"].map((item) =>
+              {copy.header.navigation.map((item) =>
             <button
-              key={item}
-              onClick={() => scrollToSection(item.toLowerCase())}
+              key={item.id}
+              onClick={() => scrollToSection(item.id)}
               className="font-sans text-sm tracking-wider uppercase text-muted-foreground hover:text-primary transition-colors duration-300">
               
-                  {item}
+                  {item.label}
                 </button>
             )}
             </> :
@@ -61,12 +64,12 @@ const Header = () => {
             to="/"
             className="font-sans text-sm tracking-wider uppercase text-muted-foreground hover:text-primary transition-colors duration-300">
             
-              Home
+              {copy.header.home}
             </Link>
           }
         </nav>
 
-        <div className="flex items-center gap-2 md:gap-4">
+        <div className="flex items-center gap-1.5 md:gap-4">
           <a
             href="tel:+12063878049"
             className="hidden md:flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors">
@@ -74,7 +77,7 @@ const Header = () => {
             <Phone className="w-4 h-4" />
             <span className="font-sans text-sm">(206) 387-8049</span>
           </a>
-          <div className="flex items-center gap-2 md:gap-3">
+          <div className="flex items-center gap-1.5 md:gap-3">
             <a
               href="https://www.instagram.com/joancruz_barbershop/?hl=en"
               target="_blank"
@@ -99,10 +102,11 @@ const Header = () => {
               </svg>
             </a>
           </div>
+          <LanguageToggle />
           <Link
             to="/book"
-            className="font-sans text-[10px] md:text-xs tracking-[0.15em] md:tracking-[0.2em] uppercase px-3 py-2 md:px-6 md:py-3 bg-primary text-primary-foreground hover:bg-gold-light transition-colors duration-300 inline-flex items-center justify-center leading-none">
-            Book Now
+            className="font-sans text-[10px] md:text-xs tracking-[0.15em] md:tracking-[0.2em] uppercase px-2.5 py-2 md:px-6 md:py-3 bg-primary text-primary-foreground hover:bg-gold-light transition-colors duration-300 inline-flex items-center justify-center leading-none">
+            {copy.header.bookNow}
           </Link>
         </div>
       </div>

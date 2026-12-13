@@ -8,16 +8,9 @@ import portfolio4 from "@/assets/portfolio-4.webp";
 import portfolio5 from "@/assets/portfolio-5.webp";
 import portfolio6 from "@/assets/portfolio-6.webp";
 import portfolio7 from "@/assets/portfolio-7.webp";
+import { useLanguage } from "@/i18n/language";
 
-const images = [
-{ src: portfolio7, alt: "Classic taper with beard grooming Seattle" },
-{ src: portfolio1, alt: "Skin fade haircut by Master Barber Joan Cruz in Seattle" },
-{ src: portfolio6, alt: "Textured crop with high fade Seattle" },
-{ src: portfolio2, alt: "Mid fade with beard trim by Joan Cruz Seattle" },
-{ src: portfolio3, alt: "Low fade precision haircut Seattle barber" },
-{ src: portfolio4, alt: "Sharp line up and fade haircut Seattle" },
-{ src: portfolio5, alt: "Buzz cut skin fade Seattle barbershop" }];
-
+const images = [portfolio7, portfolio1, portfolio6, portfolio2, portfolio3, portfolio4, portfolio5];
 
 const GallerySection = () => {
   const sectionRef = useRef(null);
@@ -25,6 +18,7 @@ const GallerySection = () => {
   const [current, setCurrent] = useState(0);
   const [direction, setDirection] = useState(0);
   const touchStart = useRef<number | null>(null);
+  const { copy } = useLanguage();
 
   const go = useCallback((dir: number) => {
     setDirection(dir);
@@ -58,13 +52,13 @@ const GallerySection = () => {
           className="text-center mb-20">
           
           <p className="font-sans text-xs tracking-[0.4em] uppercase text-primary mb-4">
-            Our Work
+            {copy.gallery.eyebrow}
           </p>
           <h2 className="font-serif md:text-5xl lg:text-6xl font-semibold text-foreground mb-4 text-4xl">
-            Haircut Portfolio
+            {copy.gallery.heading}
           </h2>
           <p className="font-sans text-sm md:text-base text-muted-foreground max-w-md mx-auto">
-            Real haircuts performed by Master Barber Joan Cruz
+            {copy.gallery.subtitle}
           </p>
         </motion.div>
 
@@ -85,8 +79,8 @@ const GallerySection = () => {
             <AnimatePresence custom={direction} mode="wait">
               <motion.img
                 key={current}
-                src={images[current].src}
-                alt={images[current].alt}
+                src={images[current]}
+                alt={copy.gallery.alts[current]}
                 custom={direction}
                 variants={variants}
                 initial="enter"
@@ -101,14 +95,14 @@ const GallerySection = () => {
 
           <button
             onClick={() => go(-1)}
-            aria-label="Previous image"
+            aria-label={copy.gallery.previous}
             className="absolute left-0 md:left-4 lg:-left-14 top-1/2 -translate-y-1/2 w-10 h-10 md:w-11 md:h-11 rounded-full bg-background/70 backdrop-blur-sm border border-border flex items-center justify-center text-foreground hover:bg-background transition-colors duration-300">
             
             <ChevronLeft className="w-5 h-5" />
           </button>
           <button
             onClick={() => go(1)}
-            aria-label="Next image"
+            aria-label={copy.gallery.next}
             className="absolute right-0 md:right-4 lg:-right-14 top-1/2 -translate-y-1/2 w-10 h-10 md:w-11 md:h-11 rounded-full bg-background/70 backdrop-blur-sm border border-border flex items-center justify-center text-foreground hover:bg-background transition-colors duration-300">
             
             <ChevronRight className="w-5 h-5" />
@@ -123,7 +117,7 @@ const GallerySection = () => {
               setDirection(i > current ? 1 : -1);
               setCurrent(i);
             }}
-            aria-label={`Go to image ${i + 1}`}
+            aria-label={`${copy.gallery.goTo} ${i + 1}`}
             className={`rounded-full transition-all duration-300 ${
             i === current ?
             "w-7 h-2 bg-primary" :

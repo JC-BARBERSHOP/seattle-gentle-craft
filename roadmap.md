@@ -1,3 +1,8 @@
+# English/Spanish language toggle
+- [x] Add persistent EN/ES controls to the header and footer with English as the default.
+- [x] Translate every visible page and section, including SEO pages, pricing, alt text, and metadata.
+- [x] Add focused language tests and verify desktop/mobile switching, persistence, and purchase links (18 tests passed; browser checks passed at desktop, 390px, and 375px).
+
 # Pricing revision
 - [x] Move the immediate announcement into Services and preserve December's menu.
 - [x] Switch prices at Seattle midnight and redirect the retired pricing page to Services.

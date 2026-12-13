@@ -2,10 +2,12 @@ import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useLanguage } from "@/i18n/language";
 
 const LocationSection = () => {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-100px" });
+  const { copy } = useLanguage();
 
   const directionsUrl =
   "https://www.google.com/maps/dir/?api=1&destination=816+1st+Ave+Suite+1+Seattle+WA+98104";
@@ -20,10 +22,10 @@ const LocationSection = () => {
           className="text-center mb-16">
           
           <p className="font-sans text-xs tracking-[0.4em] uppercase text-primary mb-4">
-            Find Us
+            {copy.location.eyebrow}
           </p>
           <h2 className="font-serif md:text-5xl lg:text-6xl font-semibold text-foreground text-4xl">
-            Location
+            {copy.location.heading}
           </h2>
         </motion.div>
 
@@ -35,7 +37,7 @@ const LocationSection = () => {
           className="w-full aspect-[16/7] md:aspect-[21/9] rounded-lg overflow-hidden border border-border">
           
           <iframe
-            title="Joan Cruz Barbershop Location"
+            title={copy.location.mapTitle}
             src="https://maps.google.com/maps?q=816+1st+Ave+Suite+1,+Seattle,+WA+98104&t=&z=17&ie=UTF8&iwloc=&output=embed"
             width="100%"
             height="100%"
@@ -69,16 +71,16 @@ const LocationSection = () => {
 
             <div className="space-y-3">
               <h4 className="font-sans text-xs tracking-[0.3em] uppercase text-primary">
-                Business Hours
+                {copy.location.hoursHeading}
               </h4>
               <div className="space-y-1 font-sans text-sm text-muted-foreground">
                 <div className="flex justify-between gap-6">
-                  <span>Monday – Friday</span>
-                  <span className="text-foreground">10:00 AM – 6:00 PM</span>
+                  <span>{copy.location.weekdays}</span>
+                  <span className="text-foreground">{copy.location.weekdaysHours}</span>
                 </div>
                 <div className="flex justify-between gap-6">
-                  <span>Saturday – Sunday</span>
-                  <span className="text-foreground">Closed</span>
+                  <span>{copy.location.weekend}</span>
+                  <span className="text-foreground">{copy.location.closed}</span>
                 </div>
               </div>
             </div>
@@ -91,7 +93,7 @@ const LocationSection = () => {
               rel="noopener noreferrer">
               
               <MapPin className="w-4 h-4 mr-2 stroke-[1.5] group-hover:text-primary transition-colors" />
-              Get Directions
+              {copy.location.directions}
             </a>
           </Button>
         </motion.div>

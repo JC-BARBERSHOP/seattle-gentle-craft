@@ -1,10 +1,12 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Link } from "react-router-dom";
+import { useLanguage } from "@/i18n/language";
 
 const BookingSection = () => {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-100px" });
+  const { copy } = useLanguage();
 
   return (
     <section id="booking" className="section-padding bg-background" ref={ref}>
@@ -15,16 +17,15 @@ const BookingSection = () => {
           transition={{ duration: 0.8 }}>
           
           <p className="font-sans text-xs tracking-[0.4em] uppercase text-primary mb-4">
-            Ready?
+            {copy.booking.eyebrow}
           </p>
           <h2 className="font-serif md:text-5xl lg:text-6xl font-semibold text-foreground mb-6 text-3xl">
-            Book Your Appointment
+            {copy.booking.heading}
             <br />
-            <span className="text-gradient-gold">in Seattle Today</span>
+            <span className="text-gradient-gold">{copy.booking.headingAccent}</span>
           </h2>
           <p className="font-sans text-lg text-muted-foreground mb-8 max-w-xl mx-auto leading-relaxed">
-            Experience the elevated standard in men's grooming. Schedule your visit 
-            with Joan Cruz Barbershop in Seattle, Washington.
+            {copy.booking.description}
           </p>
 
 
@@ -32,11 +33,11 @@ const BookingSection = () => {
             <Link
               to="/book"
               className="font-sans text-xs tracking-[0.2em] uppercase px-12 py-4 bg-primary text-primary-foreground hover:bg-gold-light transition-colors duration-300">
-              Book Online
+              {copy.booking.online}
             </Link>
             <a
               className="font-sans text-xs tracking-[0.2em] uppercase px-12 py-4 border border-primary/30 text-foreground hover:border-primary transition-colors duration-300" href="tel:+12063878049">
-              Call (206) 387-8049 
+              {copy.booking.call}
             </a>
           </div>
         </motion.div>

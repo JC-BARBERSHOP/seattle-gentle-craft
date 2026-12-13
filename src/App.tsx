@@ -12,6 +12,7 @@ import BeardTrimSeattle from "./pages/BeardTrimSeattle";
 import SeattleBarbershopNearMe from "./pages/SeattleBarbershopNearMe";
 import Book from "./pages/Book";
 import Pricing2027 from "./pages/Pricing2027";
+import { LanguageProvider } from "./i18n/language";
 
 const queryClient = new QueryClient();
 
@@ -21,6 +22,7 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter>
+        <LanguageProvider>
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/best-barber-seattle" element={<BestBarberSeattle />} />
@@ -32,6 +34,7 @@ const App = () => (
           <Route path="/2027-pricing" element={<Pricing2027 />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
+        </LanguageProvider>
       </BrowserRouter>
     </TooltipProvider>
   </QueryClientProvider>

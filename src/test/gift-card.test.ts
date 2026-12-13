@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 import path from "node:path";
+import { siteCopy } from "@/i18n/translations";
 
 const read = (file: string) =>
   readFileSync(path.resolve(__dirname, "..", file), "utf8");
@@ -21,15 +22,13 @@ describe("Gift cards", () => {
     expect(section).not.toContain("/__l5e/");
   });
 
-  it("shows the requested heading and copy", () => {
-    expect(section).toContain("Gift Cards Available");
-    expect(section).toContain("Buy a Gift Card");
-    expect(section).toContain(
-      "delivered instantly\n            by text or email — perfect for birthdays, holidays, and the man who has\n            everything.",
-    );
+  it("keeps the requested English heading and copy", () => {
+    expect(siteCopy.en.gift.heading).toBe("Gift Cards Available");
+    expect(siteCopy.en.gift.button).toBe("Buy a Gift Card");
+    expect(siteCopy.en.gift.description).toContain("delivered instantly by text or email");
   });
 
-  it("renders on the homepage and in the footer", () => {
+  it("renders on the homepage and keeps the same footer purchase link", () => {
     expect(read("pages/Index.tsx")).toContain("<GiftCardSection />");
     expect(read("components/Footer.tsx")).toContain(GIFT_URL);
   });

@@ -1,16 +1,18 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import heroImage from "@/assets/hero-barbershop.webp";
-
+import { useLanguage } from "@/i18n/language";
 
 const HeroSection = () => {
+  const { copy } = useLanguage();
+
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image */}
       <div className="absolute inset-0">
         <img
           src={heroImage}
-          alt="Luxury barbershop interior in Seattle Washington"
+          alt={copy.hero.imageAlt}
           className="w-full h-full object-cover"
           loading="eager" />
         
@@ -29,8 +31,8 @@ const HeroSection = () => {
           <p className="font-serif md:text-3xl lg:text-4xl font-semibold text-foreground mb-6 md:mb-8 text-3xl">
             Joan Cruz Barbershop
           </p>
-          <p className="font-sans text-[10px] md:text-xs tracking-[0.4em] uppercase text-primary mb-4 md:mb-6">ESTABLISHED 2020 . NOW IN SEATTLE
-
+          <p className="font-sans text-[10px] md:text-xs tracking-[0.4em] uppercase text-primary mb-4 md:mb-6">
+            {copy.hero.established}
           </p>
         </motion.div>
 
@@ -40,9 +42,9 @@ const HeroSection = () => {
           transition={{ duration: 1, delay: 0.5 }}
           className="font-serif text-4xl md:text-7xl lg:text-8xl font-semibold leading-[1.05] tracking-tight text-foreground mb-6 md:mb-8">
           
-          Seattle's Premier Barbershop
+          {copy.hero.title}
           <br />
-          <span className="text-gradient-gold">for Modern Men</span>
+          <span className="text-gradient-gold">{copy.hero.titleAccent}</span>
         </motion.h1>
 
         <motion.p
@@ -50,9 +52,7 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.7 }}
           className="font-sans text-base md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 md:mb-12 leading-relaxed">
-          An elevated, one-on-one boutique barbershop experience in the heart of
-          Seattle, specializing in precision haircuts, classic scissor cuts, skin
-          fades, and expert beard grooming.
+          {copy.hero.description}
         </motion.p>
 
         <motion.div
@@ -63,12 +63,12 @@ const HeroSection = () => {
           <Link
             to="/book"
             className="font-sans text-xs tracking-[0.2em] uppercase px-10 py-4 bg-primary text-primary-foreground hover:bg-gold-light transition-colors duration-300">
-            Book Appointment
+            {copy.hero.book}
           </Link>
           <a
             href="#services"
             className="font-sans text-xs tracking-[0.2em] uppercase px-10 py-4 border border-primary/30 text-foreground hover:border-primary hover:text-primary transition-colors duration-300">
-            View Services
+            {copy.hero.services}
           </a>
         </motion.div>
       </div>

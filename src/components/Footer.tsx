@@ -1,7 +1,11 @@
 import { Link } from "react-router-dom";
 import officialLogo from "@/assets/joan-cruz-official-logo.webp";
+import LanguageToggle from "@/components/LanguageToggle";
+import { useLanguage } from "@/i18n/language";
 
 const Footer = () => {
+  const { copy } = useLanguage();
+
   return (
     <footer className="bg-charcoal-dark border-t border-border">
       <div className="max-w-6xl mx-auto px-6 md:px-12 py-16">
@@ -14,24 +18,17 @@ const Footer = () => {
               className="h-12 w-auto mb-4" />
             
             <p className="font-sans text-sm text-muted-foreground leading-relaxed">
-              Seattle's elevated standard in men's grooming. Precision haircuts, 
-              luxury grooming, and an experience designed for modern professionals.
+              {copy.footer.description}
             </p>
           </div>
 
           {/* Quick Links */}
           <div>
             <h4 className="font-sans text-xs tracking-[0.3em] uppercase text-foreground mb-6">
-              Services
+              {copy.footer.servicesHeading}
             </h4>
             <nav className="space-y-3">
-              {[
-              { label: "Best Barber in Seattle", to: "/best-barber-seattle" },
-              { label: "Men's Haircut Seattle", to: "/mens-haircut-seattle" },
-              { label: "Fade Haircut Seattle", to: "/fade-haircut-seattle" },
-              { label: "Beard Trim Seattle", to: "/beard-trim-seattle" },
-              { label: "Barbershop Near Me", to: "/seattle-barbershop-near-me" }].
-              map((link) =>
+              {copy.footer.serviceLinks.map((link) =>
               <Link
                 key={link.to}
                 to={link.to}
@@ -46,7 +43,7 @@ const Footer = () => {
                 rel="noopener noreferrer"
                 className="block font-sans text-sm text-muted-foreground hover:text-primary transition-colors">
                 
-                Gift Cards
+                {copy.footer.giftCards}
               </a>
             </nav>
           </div>
@@ -54,7 +51,7 @@ const Footer = () => {
           {/* Contact */}
           <div>
             <h4 className="font-sans text-xs tracking-[0.3em] uppercase text-foreground mb-6">
-              Contact
+              {copy.footer.contact}
             </h4>
             <div className="space-y-3 font-sans text-sm text-muted-foreground">
               <p>Joan Cruz Barbershop</p>
@@ -65,11 +62,11 @@ const Footer = () => {
             </div>
 
             <h4 className="font-sans text-xs tracking-[0.3em] uppercase text-foreground mt-6 mb-3">
-              Hours
+              {copy.footer.hours}
             </h4>
             <div className="space-y-1 font-sans text-sm text-muted-foreground">
-              <p>Mon – Fri: 10AM – 6PM</p>
-              <p>Sat – Sun: Closed</p>
+              <p>{copy.footer.weekdays}</p>
+              <p>{copy.footer.weekend}</p>
             </div>
           </div>
         </div>
@@ -78,11 +75,14 @@ const Footer = () => {
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="font-sans text-xs text-muted-foreground">
-            © {new Date().getFullYear()} Joan Cruz Barbershop. All rights reserved.
+            © {new Date().getFullYear()} Joan Cruz Barbershop. {copy.footer.rights}
           </p>
-          <p className="font-sans text-xs text-muted-foreground">
-            Premium Men's Grooming · Seattle, Washington
-          </p>
+          <div className="flex flex-col sm:flex-row items-center gap-4">
+            <p className="font-sans text-xs text-muted-foreground">
+              {copy.footer.tagline}
+            </p>
+            <LanguageToggle variant="footer" />
+          </div>
         </div>
       </div>
     </footer>);

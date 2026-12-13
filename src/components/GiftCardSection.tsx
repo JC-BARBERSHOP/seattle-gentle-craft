@@ -1,12 +1,14 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import giftCardImage from "@/assets/joan-egift-card.webp";
+import { useLanguage } from "@/i18n/language";
 
 const GIFT_CARD_URL = "https://app.squareup.com/gift/ML28S32KYFAJC/order";
 
 const GiftCardSection = () => {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-100px" });
+  const { copy } = useLanguage();
 
   return (
     <section id="gift-cards" className="section-padding bg-background" ref={ref}>
@@ -18,16 +20,13 @@ const GiftCardSection = () => {
           className="text-center lg:text-left">
           
           <p className="font-sans text-xs tracking-[0.4em] uppercase text-primary mb-4">
-            Gifting
+            {copy.gift.eyebrow}
           </p>
           <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground">
-            Gift Cards Available
+            {copy.gift.heading}
           </h2>
           <p className="font-sans text-base md:text-lg text-muted-foreground mt-6 leading-relaxed lg:max-w-xl">
-            Give the gift of an elevated grooming experience. Joan Cruz Barbershop
-            e-gift cards are available in any custom amount and delivered instantly
-            by text or email — perfect for birthdays, holidays, and the man who has
-            everything.
+            {copy.gift.description}
           </p>
           <a
             href={GIFT_CARD_URL}
@@ -35,7 +34,7 @@ const GiftCardSection = () => {
             rel="noopener noreferrer"
             className="mt-10 inline-block font-sans text-xs tracking-[0.2em] uppercase px-12 py-4 bg-primary text-primary-foreground hover:bg-gold-light transition-colors duration-300">
             
-            Buy a Gift Card
+            {copy.gift.button}
           </a>
         </motion.div>
 
@@ -46,7 +45,7 @@ const GiftCardSection = () => {
           
           <img
             src={giftCardImage}
-            alt="Joan Cruz Barbershop e-gift card"
+            alt={copy.gift.imageAlt}
             loading="lazy"
             decoding="async"
             className="w-full h-auto drop-shadow-[0_18px_35px_rgba(0,0,0,0.35)]" />

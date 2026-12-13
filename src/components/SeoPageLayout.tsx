@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
+import { useLanguage } from "@/i18n/language";
 
 interface SeoPageLayoutProps {
   title: string;
@@ -10,6 +11,8 @@ interface SeoPageLayoutProps {
 }
 
 const SeoPageLayout = ({ title, subtitle, children }: SeoPageLayoutProps) => {
+  const { copy } = useLanguage();
+
   return (
     <>
       <Header />
@@ -53,16 +56,16 @@ const SeoPageLayout = ({ title, subtitle, children }: SeoPageLayoutProps) => {
         <section className="section-padding bg-secondary text-center">
           <div className="max-w-2xl mx-auto">
             <h2 className="font-serif text-3xl md:text-4xl font-semibold text-foreground mb-6">
-              Ready to Experience the Difference?
+              {copy.seoLayout.ctaHeading}
             </h2>
             <p className="font-sans text-muted-foreground mb-8">
-              Book your appointment with Joan Cruz Barbershop in Seattle today.
+              {copy.seoLayout.ctaText}
             </p>
             <Link
               to="/book"
               className="inline-block font-sans text-xs tracking-[0.2em] uppercase px-10 py-4 bg-primary text-primary-foreground hover:bg-gold-light transition-colors duration-300"
             >
-              Book Appointment
+              {copy.seoLayout.ctaButton}
             </Link>
           </div>
         </section>
