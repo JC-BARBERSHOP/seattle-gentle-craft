@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import logoWhite from "@/assets/logo-joan-cruz.png";
+import officialLogo from "@/assets/joan-cruz-official-logo.webp.asset.json";
 
 const Footer = () => {
   return (
@@ -9,7 +9,7 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <img
-              src={logoWhite}
+              src={officialLogo.url}
               alt="JC Barbershop Seattle"
               className="h-12 w-auto mb-4" />
             
