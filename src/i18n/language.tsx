@@ -1,17 +1,12 @@
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { useLocation } from "react-router-dom";
 import { siteCopy } from "@/i18n/translations";
 
-export type Language = "en" | "es";
+import { LanguageContext, type Language } from "@/i18n/language-context";
+
+export type { Language };
 export const LANGUAGE_STORAGE_KEY = "jc-language";
 
-interface LanguageContextValue {
-  language: Language;
-  setLanguage: (language: Language) => void;
-  copy: (typeof siteCopy)[Language];
-}
-
-const LanguageContext = createContext<LanguageContextValue | null>(null);
 
 const ENGLISH_METADATA = {
   title: "Joan Cruz Barbershop | Seattle Barber Shop",
