@@ -74,6 +74,26 @@ describe("sitewide language preference", () => {
     expect(document.title).toBe("Corte de cabello para hombre en Seattle | Joan Cruz");
   });
 
+  it("uses the requested FAQ metadata in both languages", () => {
+    const container = renderLanguage("/faq");
+    expect(document.title).toBe("Barber FAQ Seattle | Appointments, Prices & Parking — Joan Cruz Barbershop");
+    expect(document.querySelector('meta[name="description"]')?.getAttribute("content")).toContain("appointments vs walk-ins");
+
+    clickButton(container, "ES");
+    expect(document.title).toBe("Preguntas frecuentes de barbería en Seattle | Joan Cruz Barbershop");
+    expect(document.querySelector('meta[name="description"]')?.getAttribute("content")).toContain("Reserva en línea.");
+  });
+
+  it("keeps the Spanish landing page metadata in Spanish for either toggle choice", () => {
+    const container = renderLanguage("/barbero-en-seattle");
+    expect(document.documentElement.lang).toBe("es");
+    expect(document.title).toBe("Barbero en Seattle | Joan Cruz Barbershop — Pioneer Square");
+
+    clickButton(container, "ES");
+    expect(document.title).toBe("Barbero en Seattle | Joan Cruz Barbershop — Pioneer Square");
+    expect(document.querySelector('meta[name="description"]')?.getAttribute("content")).toContain("Se habla español.");
+  });
+
   it("switches back to English and restores the original metadata", () => {
     window.localStorage.setItem(LANGUAGE_STORAGE_KEY, "es");
     const container = renderLanguage();

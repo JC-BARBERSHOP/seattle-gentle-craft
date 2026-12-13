@@ -8,6 +8,11 @@
 - [x] Switch prices at Seattle midnight and redirect the retired pricing page to Services.
 - [x] Verify real-date desktop/mobile flows and January rollover; leave unpublished.
 
+# FAQ and Spanish landing pages
+- [x] Add /faq with ten bilingual Q&As, route metadata, FAQPage schema, and Square booking links.
+- [x] Add permanently Spanish /barbero-en-seattle with services, location, and booking details.
+- [x] Add both footer links and verify desktop/mobile language, metadata, routing, and booking flows.
+
 # Vercel direct pricing access
 - [x] Reproduce the live custom-domain 404 in a fresh browser tab.
 - [x] Add the Vercel SPA fallback while preserving booking and scheduled pricing behavior.

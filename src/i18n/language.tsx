@@ -13,6 +13,17 @@ const ENGLISH_METADATA = {
   description: "Premium men's grooming in Seattle specializing in precision haircuts, skin fades, and beard trims. Book your appointment today.",
 };
 
+const ENGLISH_METADATA_BY_PATH: Record<string, { title: string; description: string }> = {
+  "/faq": {
+    title: "Barber FAQ Seattle | Appointments, Prices & Parking — Joan Cruz Barbershop",
+    description: "Answers from a master barber in Pioneer Square, Seattle: appointments vs walk-ins, prices, parking, how long a skin fade lasts, taper vs skin fade, and what to expect on your first visit. Book online.",
+  },
+  "/barbero-en-seattle": {
+    title: "Barbero en Seattle | Joan Cruz Barbershop — Pioneer Square",
+    description: "Barbero maestro en Pioneer Square, Seattle. Estudio privado, un cliente a la vez, 18 años de experiencia. Skin fades, cortes clásicos y barba. Reserva tu cita en línea. Se habla español.",
+  },
+};
+
 const SPANISH_METADATA: Record<string, { title: string; description: string }> = {
   "/": {
     title: "Joan Cruz Barbershop | Barbería en Seattle",
@@ -41,6 +52,14 @@ const SPANISH_METADATA: Record<string, { title: string; description: string }> =
   "/2027-pricing": {
     title: "Precios de servicios para 2027 | Joan Cruz Barbershop",
     description: "Consulta el menú de servicios y precios de Joan Cruz Barbershop que entra en vigor el 1 de enero de 2027.",
+  },
+  "/faq": {
+    title: "Preguntas frecuentes de barbería en Seattle | Joan Cruz Barbershop",
+    description: "Respuestas de un barbero maestro en Pioneer Square, Seattle: citas, precios, estacionamiento, duración de un degradado, diferencias entre taper y degradado y qué esperar en tu primera visita. Reserva en línea.",
+  },
+  "/barbero-en-seattle": {
+    title: "Barbero en Seattle | Joan Cruz Barbershop — Pioneer Square",
+    description: "Barbero maestro en Pioneer Square, Seattle. Estudio privado, un cliente a la vez, 18 años de experiencia. Skin fades, cortes clásicos y barba. Reserva tu cita en línea. Se habla español.",
   },
 };
 
@@ -85,11 +104,14 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
   }, []);
 
   useEffect(() => {
-    const metadata = language === "es"
-      ? SPANISH_METADATA[pathname] ?? SPANISH_METADATA["/"]
-      : ENGLISH_METADATA;
+    const isSpanishOnlyPage = pathname === "/barbero-en-seattle";
+    const metadata = isSpanishOnlyPage
+      ? SPANISH_METADATA[pathname]
+      : language === "es"
+        ? SPANISH_METADATA[pathname] ?? SPANISH_METADATA["/"]
+        : ENGLISH_METADATA_BY_PATH[pathname] ?? ENGLISH_METADATA;
 
-    document.documentElement.lang = language;
+    document.documentElement.lang = isSpanishOnlyPage ? "es" : language;
     document.title = metadata.title;
     setMeta("name", "description", metadata.description);
     setMeta("property", "og:title", metadata.title);

@@ -12,6 +12,8 @@ import BeardTrimSeattle from "./pages/BeardTrimSeattle";
 import SeattleBarbershopNearMe from "./pages/SeattleBarbershopNearMe";
 import Book from "./pages/Book";
 import Pricing2027 from "./pages/Pricing2027";
+import Faq from "./pages/Faq";
+import BarberoEnSeattle from "./pages/BarberoEnSeattle";
 import { LanguageProvider } from "./i18n/language";
 
 const queryClient = new QueryClient();
@@ -32,6 +34,8 @@ const App = () => (
           <Route path="/seattle-barbershop-near-me" element={<SeattleBarbershopNearMe />} />
           <Route path="/book" element={<Book />} />
           <Route path="/2027-pricing" element={<Pricing2027 />} />
+          <Route path="/faq" element={<Faq />} />
+          <Route path="/barbero-en-seattle" element={<BarberoEnSeattle />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
         </LanguageProvider>
