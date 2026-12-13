@@ -40,6 +40,14 @@ const Footer = () => {
                   {link.label}
                 </Link>
               )}
+              <a
+                href="https://app.squareup.com/gift/ML28S32KYFAJC/order"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block font-sans text-sm text-muted-foreground hover:text-primary transition-colors">
+                
+                Gift Cards
+              </a>
             </nav>
           </div>
 
