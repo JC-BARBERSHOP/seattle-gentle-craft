@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Phone, Instagram } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { useEffect, useState } from "react";
-import officialLogo from "@/assets/joan-cruz-official-logo.webp.asset.json";
+import logoWhite from "@/assets/logo-joan-cruz.png";
 
 const Header = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -35,7 +35,7 @@ const Header = () => {
       <div className="max-w-7xl mx-auto px-4 md:px-12 flex items-center justify-between h-16 md:h-20">
         <Link to="/" className="flex items-center">
           <motion.img
-            src={officialLogo.url}
+            src={logoWhite}
             alt="JC Barbershop - Premium Men's Grooming Seattle"
             className="h-10 md:h-14 w-auto block"
             whileHover={{ opacity: 0.8, scale: 1.02 }}
