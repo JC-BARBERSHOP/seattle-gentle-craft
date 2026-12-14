@@ -23,7 +23,7 @@ export const seoPages: Record<SeoPageSlug, Record<Language, SeoPageContent>> = {
           heading: "What Makes a Great Barber in Seattle?",
           paragraphs: [
             "Finding the best barber in Seattle requires more than a quick search. It demands a professional who combines technical mastery with an understanding of personal style. At Joan Cruz Barbershop, we believe that every haircut is a reflection of the individual — a statement of precision, confidence, and attention to detail that sets the standard for men's grooming in Seattle, Washington.",
-            "Joan Cruz brings over 15 years of professional barbering experience to Seattle. Having honed his craft in Miami's competitive grooming scene, Joan developed a reputation for consistency, precision, and a client-first approach that earned him a loyal following among professionals, entrepreneurs, and executives who demand excellence.",
+            "Joan Cruz brings over 18 years of professional barbering experience to Seattle. Having honed his craft in Miami's competitive grooming scene, Joan developed a reputation for consistency, precision, and a client-first approach that earned him a loyal following among professionals, entrepreneurs, and executives who demand excellence.",
           ],
         },
         {
@@ -57,7 +57,7 @@ export const seoPages: Record<SeoPageSlug, Record<Language, SeoPageContent>> = {
           heading: "¿Qué distingue a un gran barbero en Seattle?",
           paragraphs: [
             "Encontrar al mejor barbero de Seattle requiere más que una búsqueda rápida. Exige un profesional que combine el dominio técnico con una comprensión del estilo personal. En Joan Cruz Barbershop, creemos que cada corte de cabello refleja a la persona: una expresión de precisión, confianza y atención al detalle que marca el estándar del cuidado masculino en Seattle, Washington.",
-            "Joan Cruz aporta más de 15 años de experiencia profesional a Seattle. Tras perfeccionar su oficio en el competitivo sector de Miami, Joan se ganó una reputación de consistencia, precisión y atención centrada en el cliente, creando una clientela fiel de profesionales, emprendedores y ejecutivos que exigen la excelencia.",
+            "Joan Cruz aporta más de 18 años de experiencia profesional a Seattle. Tras perfeccionar su oficio en el competitivo sector de Miami, Joan se ganó una reputación de consistencia, precisión y atención centrada en el cliente, creando una clientela fiel de profesionales, emprendedores y ejecutivos que exigen la excelencia.",
           ],
         },
         {
@@ -93,7 +93,7 @@ export const seoPages: Record<SeoPageSlug, Record<Language, SeoPageContent>> = {
           heading: "Premium Men's Haircuts in Seattle",
           paragraphs: [
             "A great men's haircut in Seattle starts with understanding. At Joan Cruz Barbershop, every appointment begins with a thorough consultation — discussing your lifestyle, preferences, hair type, and the look you want to achieve. This personalized approach ensures that every cut is tailored specifically to you, not pulled from a catalog of generic styles.",
-            "Joan Cruz has spent over 15 years perfecting his approach to men's haircuts. From classic gentleman's cuts and textured crops to modern disconnected styles, his technical range allows him to execute virtually any look with precision and consistency. Whether you prefer something clean and conservative or bold and contemporary, the result is always sharp, polished, and uniquely yours.",
+            "Joan Cruz has spent over 18 years perfecting his approach to men's haircuts. From classic gentleman's cuts and textured crops to modern disconnected styles, his technical range allows him to execute virtually any look with precision and consistency. Whether you prefer something clean and conservative or bold and contemporary, the result is always sharp, polished, and uniquely yours.",
           ],
         },
         {
@@ -127,7 +127,7 @@ export const seoPages: Record<SeoPageSlug, Record<Language, SeoPageContent>> = {
           heading: "Cortes de cabello premium para hombre en Seattle",
           paragraphs: [
             "Un gran corte de cabello para hombre en Seattle comienza por escucharte. En Joan Cruz Barbershop, cada cita empieza con una consulta detallada sobre tu estilo de vida, tus preferencias, tu tipo de cabello y el look que deseas. Este enfoque personalizado garantiza que cada corte se adapte específicamente a ti, en lugar de salir de un catálogo de estilos genéricos.",
-            "Joan Cruz ha dedicado más de 15 años a perfeccionar su enfoque del corte masculino. Desde cortes clásicos de caballero y estilos texturizados hasta looks modernos desconectados, su dominio técnico le permite realizar prácticamente cualquier estilo con precisión y consistencia. Ya prefieras algo limpio y conservador o atrevido y contemporáneo, el resultado siempre es definido, pulido y exclusivamente tuyo.",
+            "Joan Cruz ha dedicado más de 18 años a perfeccionar su enfoque del corte masculino. Desde cortes clásicos de caballero y estilos texturizados hasta looks modernos desconectados, su dominio técnico le permite realizar prácticamente cualquier estilo con precisión y consistencia. Ya prefieras algo limpio y conservador o atrevido y contemporáneo, el resultado siempre es definido, pulido y exclusivamente tuyo.",
           ],
         },
         {
@@ -162,7 +162,7 @@ export const seoPages: Record<SeoPageSlug, Record<Language, SeoPageContent>> = {
         {
           heading: "Expert Fade Haircuts in Seattle",
           paragraphs: [
-            "The fade haircut is one of the most requested services in modern men's grooming — and for good reason. A well-executed fade creates a clean, sharp silhouette that works with virtually any style on top. But the difference between a good fade and a great one comes down to technique, precision, and the barber behind the clippers. At Joan Cruz Barbershop in Seattle, fade haircuts are a signature service refined over 15 years of dedicated practice.",
+            "The fade haircut is one of the most requested services in modern men's grooming — and for good reason. A well-executed fade creates a clean, sharp silhouette that works with virtually any style on top. But the difference between a good fade and a great one comes down to technique, precision, and the barber behind the clippers. At Joan Cruz Barbershop in Seattle, fade haircuts are a signature service refined over 18 years of dedicated practice.",
             "Joan Cruz specializes in every variation of the fade: skin fades that blend seamlessly from bare skin, low fades that maintain a conservative profile, mid fades that offer a balanced transition, and high fades that create dramatic contrast. Each fade is customized to complement your face shape, hair texture, and personal style.",
           ],
         },
@@ -196,7 +196,7 @@ export const seoPages: Record<SeoPageSlug, Record<Language, SeoPageContent>> = {
         {
           heading: "Cortes con degradado profesionales en Seattle",
           paragraphs: [
-            "El corte con degradado es uno de los servicios más solicitados en el cuidado masculino moderno, y con razón. Un degradado bien ejecutado crea una silueta limpia y definida que funciona con prácticamente cualquier estilo en la parte superior. Pero la diferencia entre un buen degradado y uno excelente depende de la técnica, la precisión y el barbero detrás de la máquina. En Joan Cruz Barbershop en Seattle, los cortes con degradado son un servicio insignia perfeccionado durante 15 años de práctica dedicada.",
+            "El corte con degradado es uno de los servicios más solicitados en el cuidado masculino moderno, y con razón. Un degradado bien ejecutado crea una silueta limpia y definida que funciona con prácticamente cualquier estilo en la parte superior. Pero la diferencia entre un buen degradado y uno excelente depende de la técnica, la precisión y el barbero detrás de la máquina. En Joan Cruz Barbershop en Seattle, los cortes con degradado son un servicio insignia perfeccionado durante 18 años de práctica dedicada.",
             "Joan Cruz se especializa en todas las variantes del degradado: degradados al ras con transiciones impecables desde la piel, degradados bajos que mantienen un perfil conservador, degradados medios que ofrecen una transición equilibrada y degradados altos que crean un contraste marcado. Cada degradado se personaliza para complementar la forma de tu rostro, la textura de tu cabello y tu estilo personal.",
           ],
         },
@@ -233,7 +233,7 @@ export const seoPages: Record<SeoPageSlug, Record<Language, SeoPageContent>> = {
           heading: "Professional Beard Trimming in Seattle",
           paragraphs: [
             "A well-groomed beard is a defining feature of the modern professional man. It communicates discipline, attention to detail, and personal pride. At Joan Cruz Barbershop in Seattle, beard trimming is approached with the same level of precision and care as every haircut we deliver. Whether you're maintaining a close-cropped corporate beard or sculpting a fuller, more textured style, Joan brings the expertise and tools necessary to achieve a flawless result.",
-            "With over 15 years of experience in men's grooming, Joan has developed a refined approach to beard work that accounts for growth patterns, face shape, and personal style. This isn't a quick trim with generic clippers — it's a thoughtful process designed to enhance your features and deliver a beard that looks intentional, polished, and distinctly you.",
+            "With over 18 years of experience in men's grooming, Joan has developed a refined approach to beard work that accounts for growth patterns, face shape, and personal style. This isn't a quick trim with generic clippers — it's a thoughtful process designed to enhance your features and deliver a beard that looks intentional, polished, and distinctly you.",
           ],
         },
         {
@@ -267,7 +267,7 @@ export const seoPages: Record<SeoPageSlug, Record<Language, SeoPageContent>> = {
           heading: "Arreglo profesional de barba en Seattle",
           paragraphs: [
             "Una barba bien cuidada es un rasgo distintivo del hombre profesional moderno. Comunica disciplina, atención al detalle y orgullo personal. En Joan Cruz Barbershop en Seattle, el arreglo de barba recibe el mismo nivel de precisión y dedicación que cada corte de cabello. Ya sea que mantengas una barba corta de estilo corporativo o quieras esculpir un estilo más poblado y texturizado, Joan cuenta con la experiencia y las herramientas necesarias para lograr un resultado impecable.",
-            "Con más de 15 años de experiencia en el cuidado masculino, Joan ha desarrollado un enfoque refinado que tiene en cuenta el patrón de crecimiento, la forma del rostro y el estilo personal. No se trata de un recorte rápido con una máquina genérica, sino de un proceso cuidadoso diseñado para realzar tus rasgos y lograr una barba intencional, pulida y con tu propia identidad.",
+            "Con más de 18 años de experiencia en el cuidado masculino, Joan ha desarrollado un enfoque refinado que tiene en cuenta el patrón de crecimiento, la forma del rostro y el estilo personal. No se trata de un recorte rápido con una máquina genérica, sino de un proceso cuidadoso diseñado para realzar tus rasgos y lograr una barba intencional, pulida y con tu propia identidad.",
           ],
         },
         {
@@ -303,7 +303,7 @@ export const seoPages: Record<SeoPageSlug, Record<Language, SeoPageContent>> = {
           heading: "Your Local Premium Barbershop in Seattle",
           paragraphs: [
             "When you search for a barbershop near you in Seattle, you're looking for more than convenience — you're looking for quality, consistency, and a grooming experience that matches your standards. Joan Cruz Barbershop was founded on the belief that every man deserves access to premium barbering services, regardless of whether he lives in Downtown Seattle, Capitol Hill, West Seattle, or the surrounding neighborhoods.",
-            "Our Seattle barbershop is strategically located to serve professionals across the city. But what truly sets us apart isn't our location — it's the experience. From the moment you walk in, you'll notice the difference: a clean, modern space designed for focus and comfort, premium tools and products, and a master barber with over 15 years of experience dedicated to delivering results that exceed your expectations.",
+            "Our Seattle barbershop is strategically located to serve professionals across the city. But what truly sets us apart isn't our location — it's the experience. From the moment you walk in, you'll notice the difference: a clean, modern space designed for focus and comfort, premium tools and products, and a master barber with over 18 years of experience dedicated to delivering results that exceed your expectations.",
           ],
         },
         {
@@ -337,7 +337,7 @@ export const seoPages: Record<SeoPageSlug, Record<Language, SeoPageContent>> = {
           heading: "Tu barbería premium local en Seattle",
           paragraphs: [
             "Cuando buscas una barbería cerca de ti en Seattle, no solo buscas comodidad: buscas calidad, consistencia y una experiencia de cuidado personal que esté a la altura de tus estándares. Joan Cruz Barbershop nació de la convicción de que todo hombre merece acceso a servicios de barbería premium, ya sea que viva en el centro de Seattle, Capitol Hill, West Seattle o los vecindarios cercanos.",
-            "Nuestra barbería de Seattle tiene una ubicación estratégica para atender a profesionales de toda la ciudad. Pero lo que realmente nos distingue no es la ubicación, sino la experiencia. Desde el momento en que entras, notarás la diferencia: un espacio limpio y moderno diseñado para tu comodidad, herramientas y productos premium, y un barbero profesional con más de 15 años de experiencia dedicado a ofrecer resultados que superen tus expectativas.",
+            "Nuestra barbería de Seattle tiene una ubicación estratégica para atender a profesionales de toda la ciudad. Pero lo que realmente nos distingue no es la ubicación, sino la experiencia. Desde el momento en que entras, notarás la diferencia: un espacio limpio y moderno diseñado para tu comodidad, herramientas y productos premium, y un barbero profesional con más de 18 años de experiencia dedicado a ofrecer resultados que superen tus expectativas.",
           ],
         },
         {
