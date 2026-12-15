@@ -65,6 +65,10 @@ export const faqContent: Record<Language, FaqContent> = {
         question: "How do I book?",
         answer: "Book online in under a minute at https://joancruzbarbershop.square.site, Monday–Friday 10am–6pm. You will get confirmation and reminders. Or call (206) 387-8049. 816 1st Ave, Suite #1, Pioneer Square, Seattle.",
       },
+      {
+        question: "What is your cancellation policy?",
+        answer: "Cancellation Policy\n\nLife happens — I get it. If you need to cancel or reschedule, please do so at least 3 hours before your appointment so I can offer the chair to someone on the waitlist.\n\nThis is a private one-on-one studio: when you book, that time is reserved only for you, and late cancellations or no-shows leave an empty chair I can't fill.\n\nNo deposit required — just respect for each other's time. Repeat late cancellations may require a deposit to book future appointments. Thank you for understanding.\n— Joan",
+      },
     ],
     ctaHeading: "Ready to reserve your chair?",
     ctaText: "Book your one-on-one appointment with Joan in Pioneer Square.",
@@ -115,6 +119,10 @@ export const faqContent: Record<Language, FaqContent> = {
       {
         question: "¿Cómo reservo una cita?",
         answer: "Reserva en línea en menos de un minuto en https://joancruzbarbershop.square.site, de lunes a viernes, de 10 a. m. a 6 p. m. Recibirás confirmación y recordatorios. También puedes llamar al (206) 387-8049. 816 1st Ave, Suite #1, Pioneer Square, Seattle.",
+      },
+      {
+        question: "¿Cuál es su política de cancelación?",
+        answer: "Política de cancelación\n\nLa vida pasa — lo entiendo. Si necesita cancelar o reprogramar, hágalo al menos 3 horas antes de su cita para que pueda ofrecer el sillón a alguien en la lista de espera.\n\nEste es un estudio privado uno a uno: cuando reserva, ese tiempo está reservado solo para usted, y las cancelaciones tardías o no presentarse dejan un sillón vacío que no puedo llenar.\n\nNo se requiere depósito — solo respeto por el tiempo de cada uno. Las cancelaciones tardías repetidas pueden requerir un depósito para reservar futuras citas. Gracias por su comprensión.\n— Joan",
       },
     ],
     ctaHeading: "¿Listo para reservar tu silla?",

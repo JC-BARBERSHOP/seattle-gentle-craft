@@ -8,9 +8,9 @@ import { faqContent, SQUARE_BOOKING_URL } from "@/i18n/info-pages";
 const FAQ_SCHEMA_ID = "faq-page-schema";
 const LINK_PATTERN = /(https:\/\/joancruzbarbershop\.square\.site|\(206\) 387-8049)/g;
 
-const AnswerText = ({ answer }: { answer: string }) => (
+const LinkifiedText = ({ text }: { text: string }) => (
   <>
-    {answer.split(LINK_PATTERN).map((part, index) => {
+    {text.split(LINK_PATTERN).map((part, index) => {
       if (part === SQUARE_BOOKING_URL) {
         return (
           <a key={index} href={SQUARE_BOOKING_URL} className="text-primary hover:text-gold-light transition-colors break-words">
@@ -29,6 +29,40 @@ const AnswerText = ({ answer }: { answer: string }) => (
     })}
   </>
 );
+
+const AnswerText = ({ answer }: { answer: string }) => {
+  const paragraphs = answer.split("\n\n");
+
+  if (paragraphs.length === 1) {
+    return (
+      <p className="font-sans text-sm md:text-base text-muted-foreground leading-relaxed">
+        <LinkifiedText text={answer} />
+      </p>
+    );
+  }
+
+  return (
+    <div className="space-y-4">
+      {paragraphs.map((paragraph, index) => (
+        <p
+          key={index}
+          className={
+            index === 0
+              ? "font-sans text-sm md:text-base font-medium text-foreground leading-relaxed"
+              : "font-sans text-sm md:text-base text-muted-foreground leading-relaxed"
+          }
+        >
+          {paragraph.split("\n").map((line, lineIndex) => (
+            <span key={lineIndex} className={line.startsWith("— ") ? "italic" : undefined}>
+              {lineIndex > 0 && <br />}
+              <LinkifiedText text={line} />
+            </span>
+          ))}
+        </p>
+      ))}
+    </div>
+  );
+};
 
 const Faq = () => {
   const { language } = useLanguage();
@@ -92,9 +126,7 @@ const Faq = () => {
                 <h2 className="font-serif text-2xl md:text-3xl font-semibold text-foreground leading-snug mb-4">
                   {item.question}
                 </h2>
-                <p className="font-sans text-sm md:text-base text-muted-foreground leading-relaxed">
-                  <AnswerText answer={item.answer} />
-                </p>
+                <AnswerText answer={item.answer} />
                 {item.bookingLabel && (
                   <a
                     href={SQUARE_BOOKING_URL}
