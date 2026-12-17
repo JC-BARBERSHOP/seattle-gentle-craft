@@ -1,11 +1,5 @@
 {
-  "redirects": [
-    {
-      "source": "/book",
-      "destination": "https://joancruzbarbershop.square.site",
-      "permanent": true
-    }
-  ],
+  "redirects": [],
   "rewrites": [
     {
       "source": "/(.*)",

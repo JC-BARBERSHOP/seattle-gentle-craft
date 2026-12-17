@@ -9,11 +9,11 @@ describe("Vercel production routing", () => {
     expect(rewrite?.destination).toBe("/index.html");
   });
 
-  it("preserves the permanent Square booking redirect", () => {
-    expect(config.redirects.find(({ source }) => source === "/book")).toEqual({
-      source: "/book",
-      destination: "https://joancruzbarbershop.square.site",
-      permanent: true,
-    });
+  it("serves the same-domain booking page without a Square redirect", () => {
+    expect(config.redirects).toEqual([]);
+    const rewrite = config.rewrites.find(({ source }) =>
+      new RegExp(`^${source}$`).test("/book"),
+    );
+    expect(rewrite?.destination).toBe("/index.html");
   });
 });
